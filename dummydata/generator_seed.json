@@ -1,0 +1,81 @@
+[
+  {
+    "user_id": "687fcfb160d1cd9fcca5bb08",
+    "firm_name": "Enersol Powertech Pvt Ltd",
+    "device_id": "241202020003",
+    "name": "DG Site Alpha",
+    "address_line_1": "123 Industrial Area",
+    "address_line_2": "Phase 2 Extension",
+    "state": "Maharashtra",
+    "city": "Pune",
+    "area": "Hinjewadi",
+    "sub_area": "Phase 3",
+    "pincode": "411057",
+    "pre_sales_poc_name": "Rajesh Sharma",
+    "pre_sales_poc_phone": "9876543210",
+    "sales_poc_name": "Anjali Mehra",
+    "sales_poc_phone": "9876543211",
+    "customer_poc_name": "Suresh Patil",
+    "customer_poc_phone": "9876543212",
+    "customer_poc_email": "suresh.patil@example.com",
+    "generator_details": {
+      "make": "Kirloskar",
+      "generation": "Genset 250kVA",
+      "controller": "Deep Sea DSE7420",
+      "total_running_hours": 1245.6,
+      "ct_ratio": 150.0,
+      "last_service_date": "2024-06-15T00:00:00Z"
+    },
+    "engine_details": {
+      "make": "Cummins",
+      "model": "QSB6.7",
+      "serial_number": "ENG123456789",
+      "date_of_manufacture": "2023-03-20T00:00:00Z",
+      "rpm": 1500.0
+    },
+    "alternator_details": {
+      "make": "Stamford",
+      "model": "UCI274C",
+      "serial_number": "ALT987654321",
+      "date_of_manufacture": "2023-04-25T00:00:00Z"
+    },
+    "location": {
+      "latitude": 18.5912,
+      "longitude": 73.7382,
+      "google_location": "https://maps.google.com/?q=18.5912,73.7382"
+    },
+    "distance_dgpanel_to_dg": 8.5,
+    "distance_fuel_tank_to_battery": 12.3,
+    "recce_assigned": "Amit Verma",
+    "recce_date": "2024-07-01T00:00:00Z",
+    "installation_assigned": "Vikram Nayak",
+    "installation_date": "2024-07-10T00:00:00Z",
+    "lube_pressure_max": 6.0,
+    "lube_pressure_min": 2.0,
+    "temperature_max": 110.0,
+    "temperature_min": 70.0,
+    "dg_type": "Diesel",
+    "dg_rating": 250.0,
+    "battery_number": "BAT123456",
+    "battery_volt": 12.0,
+    "battery_replacement_date": "2024-05-15T00:00:00Z",
+    "fuel_tank_details": {
+      "fuel_tank_type": "Rectangular",
+      "fuel_cost": 98.5,
+      "h1": 10.5,
+      "h2": 9.8,
+      "h3": 9.0,
+      "h4": 8.5,
+      "h5": 8.0,
+      "h6": 7.5,
+      "h7": 7.0,
+      "l1": 5.5,
+      "b1": 2.0,
+      "a": 1.2,
+      "b": 1.3,
+      "actual_working_volume": 500.0,
+      "total_tank_volume": 600.0
+    },
+    "created_at": "2025-07-22T00:00:00Z"
+  }
+] 

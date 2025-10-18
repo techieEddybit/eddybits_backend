@@ -1,0 +1,110 @@
+[
+  {
+    "_id": {
+      "$oid": "686e5e2bd875e77572844b65"
+    },
+    "git_head_commit": "3562b1a430ae6866a75f2d0fdcc79b55c8217d1d",
+    "signal_strength": "15,99",
+    "Wms": 539438,
+    "software_version": "1.001.001",
+    "device_id": "241202020003",
+    "enersol_meter_mfrr4210_1": {
+      "VLLyb": "413.7999878",
+      "A_y": "0",
+      "VLL": "414.2000122",
+      "VA_r": "0",
+      "PF_y": "0",
+      "Fwd_VAh": "1188526",
+      "VLN": "239.1000061",
+      "Hz": "50.84999847",
+      "VA_y": "0",
+      "VAR_y": "0",
+      "VA_b": "0",
+      "W_b": "0",
+      "VLNb": "238.8999939",
+      "SxNy_Fwd_VARh": "176038",
+      "VAR": "0",
+      "VLNy": "238.8000031",
+      "VLLbr": "414.5",
+      "VLLry": "414.3999939",
+      "VAR_b": "0",
+      "PF_b": "0",
+      "W_r": "0",
+      "A": "0",
+      "Fwd_Wh": "1116236",
+      "W": "0",
+      "VAR_r": "0",
+      "VLNr": "239.6000061",
+      "A_r": "0",
+      "W_y": "0",
+      "VA": "0",
+      "PF_r": "0",
+      "A_b": "0",
+      "PF": "0"
+    },
+    "fuel_sensor_td150": {
+      "height_per": "17.978"
+    },
+    "data_collected_at": "2025-07-09T17:48:46:000+05:30",
+    "created_at": {
+      "$date": "2025-07-09T12:18:51.495Z"
+    },
+    "updated_at": {
+      "$date": "2025-07-09T12:18:51.495Z"
+    }
+  },
+  {
+    "_id": {
+      "$oid": "686f85cdd875e7757285229c"
+    },
+    "device_id": "241202020003",
+    "enersol_meter_mfrr4210_1": {
+      "W_r": "0",
+      "VLLry": "0",
+      "SxNy_Fwd_VARh": "176038",
+      "A": "0",
+      "Hz": "0",
+      "VLNr": "0",
+      "VA_y": "0",
+      "Fwd_VAh": "1188526",
+      "W": "0",
+      "VLL": "0",
+      "A_b": "0",
+      "VAR_r": "0",
+      "PF_r": "0",
+      "PF_y": "0",
+      "VLNy": "0",
+      "VA_b": "0",
+      "W_y": "0",
+      "VAR_y": "0",
+      "PF": "0",
+      "PF_b": "0",
+      "A_y": "0",
+      "W_b": "0",
+      "Fwd_Wh": "1116236",
+      "A_r": "0",
+      "VLLyb": "0",
+      "VAR_b": "0",
+      "VLNb": "0",
+      "VLN": "0",
+      "VA_r": "0",
+      "VLLbr": "0",
+      "VA": "0",
+      "VAR": "0"
+    },
+    "fuel_sensor_td150": {
+      "height_per": "18.051"
+    },
+    "data_collected_at": "2025-07-10T14:50:09:000+05:30",
+    "git_head_commit": "3562b1a430ae6866a75f2d0fdcc79b55c8217d1d",
+    "signal_strength": "19,99",
+    "Wms": 0,
+    "software_version": "1.001.001",
+    "created_at": {
+      "$date": "2025-07-10T09:20:13.383Z"
+    },
+    "updated_at": {
+      "$date": "2025-07-10T09:20:13.383Z"
+    }
+  }
+]
